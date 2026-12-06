@@ -1,0 +1,32 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# ---- Dataset (large, and licensed separately) ----
+CUB_200_2011/
+segmentations/
+*.tgz
+*.tar.gz
+
+# ---- Model weights (~125 MB each, over GitHub's 100 MB file limit) ----
+checkpoints/
+*.pt
+*.pth
+
+# ---- Outputs: keep the small results, drop bulky or regenerable files ----
+outputs/**/demo/
+outputs/**/examples/
+outputs/**/*.csv
+!outputs/splits.csv
+
+# ---- Editor / OS ----
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# ---- Environments ----
+.env
+venv/
+.venv/
